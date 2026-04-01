@@ -117,7 +117,7 @@ Car-evaluation/
 
 👨‍💻 Author
 
-Afsar Azam
+Ayush Singh
 B.Tech AI Student
 
 ⸻

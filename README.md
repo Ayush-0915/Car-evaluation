@@ -1,148 +1,129 @@
 # 🚗 Car Evaluation using Decision Tree Classifier
 
-This project focuses on **Car Evaluation using Machine Learning**, where a **Decision Tree Classifier** is used to predict the quality/acceptability of cars based on multiple categorical features.
-
-The model analyzes factors like:
-
-- Buying Price
-- Maintenance Cost
-- Number of Doors
-- Seating Capacity
-- Luggage Boot Size
-- Safety Level
-
-and classifies the car into categories such as:
-
-- Unacceptable
-- Acceptable
-- Good
-- Very Good
+![Python](https://img.shields.io/badge/Python-3.13-blue)
+![Machine Learning](https://img.shields.io/badge/ML-Classification-green)
+![Model](https://img.shields.io/badge/Model-Decision%20Tree-orange)
+![Status](https://img.shields.io/badge/Status-Completed-success)
 
 ---
 
-## 📌 Project Objective
+## 📌 Project Overview
+This project builds a **Decision Tree Classifier** to evaluate cars based on features like price, maintenance cost, safety, and capacity.
 
-The main objective of this project is to build a machine learning model that can help evaluate cars automatically based on their specifications and features.
+It demonstrates a complete **Machine Learning workflow**, including preprocessing, model training, evaluation, and visualization.
 
-This helps in:
+---
 
-- Smart automobile analysis
-- Decision support systems
-- Car recommendation platforms
-- Learning classification using categorical datasets
+## 🎯 Objectives
+- Analyze categorical dataset  
+- Apply encoding techniques  
+- Train Decision Tree model  
+- Evaluate performance  
+- Visualize decision tree  
 
 ---
 
 ## 📂 Dataset
 
-The dataset used in this project is:
+The dataset contains the following attributes:
 
-- `car_evaluation.csv`
-
-It contains multiple categorical attributes related to car features and their evaluation labels.
-
----
-
-## 🛠️ Technologies Used
-
-- Python 🐍
-- Jupyter Notebook
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- Decision Tree Classifier
+| Feature   | Description |
+|----------|------------|
+| buying   | Buying price |
+| maint    | Maintenance cost |
+| doors    | Number of doors |
+| persons  | Capacity |
+| lug_boot | Luggage size |
+| safety   | Safety level |
+| class    | Car evaluation (target) |
 
 ---
 
-## ⚙️ Machine Learning Workflow
-
-The project follows these steps:
-
-1. Data Loading
-2. Data Preprocessing
-3. Label Encoding
-4. Train-Test Split
-5. Model Training using Decision Tree
-6. Prediction
-7. Accuracy Evaluation
-8. Visualization of Decision Tree
+## ⚙️ Tech Stack
+- Python  
+- NumPy  
+- Pandas  
+- Matplotlib  
+- Seaborn  
+- Scikit-learn  
+- Category Encoders  
 
 ---
 
-## 📈 Model Used
+## 🧠 Methodology
 
-### Decision Tree Classifier
-A supervised machine learning classification algorithm used to make decisions based on feature conditions.
+### 1. Data Preprocessing
+- Loaded dataset using Pandas  
+- Checked missing values  
+- Explored categorical features  
 
-Why Decision Tree?
-- Easy to understand
-- Works great on categorical data
-- Good for visualization
-- Strong baseline model
+### 2. Encoding
+- Ordinal Encoding for input features  
+- Label Encoding for target  
+
+### 3. Train-Test Split
+- 67% training / 33% testing  
+
+### 4. Model Training
+- Algorithm: Decision Tree Classifier  
+- Criterion: Gini Index  
+
+### 5. Evaluation
+- Accuracy Score  
+- Training vs Testing comparison  
+
+### 6. Visualization
+- Decision tree plotted using `plot_tree()`  
 
 ---
 
 ## 📊 Results
-
-The model successfully classifies car categories based on the given features with good accuracy.
-
-Key outcomes:
-- Accurate classification of car acceptability
-- Clear decision tree visualization
-- Better understanding of categorical ML datasets
-
----
-
-## 📁 Project Structure
-
-```bash
-Car-evaluation/
-│── Decision-tree classifier.ipynb
-│── car_evaluation.csv
-│── README.md
-```
+- Model achieved good accuracy  
+- Clear decision-making structure  
+- Easy interpretability  
 
 ---
 
 ## 🚀 How to Run
 
-1. Clone the repository
+### 1. Install Dependencies
 ```bash
-git clone https://github.com/Ayush-0915/Car-evaluation.git
-```
+pip install pandas numpy scikit-learn matplotlib seaborn category_encoders
 
-2. Open Jupyter Notebook
-```bash
+2. Run Notebook
 jupyter notebook
-```
 
-3. Run:
-```bash
-Decision-tree classifier.ipynb
-```
+📁 Project Structure
+Car-evaluation/
+│── Decision-tree classifier.ipynb
+│── car_evaluation.csv
+│── README.md
 
----
+🔮 Future Improvements
+	•	Hyperparameter tuning
+	•	Random Forest implementation
+	•	Model deployment (Streamlit)
+	•	UI dashboard
 
-## 🎯 Future Improvements
+⸻
 
-- Compare with Random Forest
-- Hyperparameter tuning
-- Deploy using Streamlit
-- Build Power BI dashboard integration
-- Add real-world car recommendation UI
+📚 Concepts Used
+	•	Classification
+	•	Decision Trees
+	•	Gini Index
+	•	Feature Encoding
 
----
+⸻
 
-## 👨‍💻 Author
+👨‍💻 Author
 
-**Ayush Singh**  
-AI/ML Enthusiast | Machine Learning Developer | Data Analytics
+Afsar Azam
+B.Tech AI Student
 
+⸻
 
----
+⭐ Acknowledgment
 
-## ⭐ If you like this project
+Dataset inspired by UCI Machine Learning Repository
 
-Give this repo a **star ⭐** and share your feedback.
+⸻
